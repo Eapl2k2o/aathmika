@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Event Handling</h1>
+    <h3 id="a">Lorem ipsum dolor sit amet.</h3>
+    <button id="b" >click</button>
+    <script>
+       let x=document.getElementById('a')
+       let y=document.getElementById('b')
+       y.addEventListener('dblclick',function(){
+        x.innerText="hello lokesh"
+        x.style.color="teal"
+       })
+
+    </script>
+</body>
+</html>
